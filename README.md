@@ -2,6 +2,10 @@
 
 [Token Vendor](https://speedrunethereum.com/challenge/token-vendor) sử dụng ERC-20 Gold (GLD). Vendor nhận 1.000 GLD khi triển khai và giao dịch với tỷ giá 100 GLD cho 1 ETH thử nghiệm. Chỉ chủ hợp đồng mới có quyền rút ETH của cửa hàng.
 
+## Ethereum Sepolia (11155111)
+
+[Vendor](https://sepolia.etherscan.io/address/0x590bb06fa3aceb5c248e73611be1293c6b96d9c7#code) · [YourToken](https://sepolia.etherscan.io/address/0x17a137d88805f0bef2751374f3a4923ceddfbf52#code)
+
 ## Chạy trên Hardhat
 
 Cài Node.js từ 22.13 và Yarn. Chạy `yarn install` và chọn `chains.hardhat` trong `packages/nextjs/scaffold.config.ts`. Mở ba terminal ở thư mục gốc để chạy lần lượt `yarn chain`, `yarn deploy`, `yarn start`. Dùng `yarn test` để kiểm thử hợp đồng.
