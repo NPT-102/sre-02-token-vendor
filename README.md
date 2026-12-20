@@ -1,3 +1,20 @@
+# SpeedRunEthereum 02 · Token Vendor
+
+[Token Vendor](https://speedrunethereum.com/challenge/token-vendor) sử dụng ERC-20 Gold (GLD). Vendor nhận 1.000 GLD khi triển khai và giao dịch với tỷ giá 100 GLD cho 1 ETH thử nghiệm. Chỉ chủ hợp đồng mới có quyền rút ETH của cửa hàng.
+
+## Chạy trên Hardhat
+
+Cài Node.js từ 22.13 và Yarn. Chạy `yarn install` và chọn `chains.hardhat` trong `packages/nextjs/scaffold.config.ts`. Mở ba terminal ở thư mục gốc để chạy lần lượt `yarn chain`, `yarn deploy`, `yarn start`. Dùng `yarn test` để kiểm thử hợp đồng.
+
+1. Mở /token-vendor, nhận ETH từ Faucet. Nhập 10 ở Buy Tokens, mua với giá 0,1 ETH.
+2. Mở một cửa sổ riêng tư để có ví thứ hai. Dán địa chỉ nhận và chuyển 2 GLD bằng Send Tokens.
+3. Nhập 5, nhấn Approve Tokens, chờ xác nhận rồi nhấn Sell Tokens. Số tiền trả lại trước phí là 0,05 ETH.
+4. Xem /events và đối chiếu số dư. Ví mua còn 3 GLD, ví nhận có 2 GLD và Vendor còn 995 GLD.
+
+[YourToken.sol](packages/hardhat/contracts/YourToken.sol) · [Vendor.sol](packages/hardhat/contracts/Vendor.sol)
+
+---
+
 # 🏗 Scaffold-ETH 2
 
 <h4 align="center">
